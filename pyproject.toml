@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "e6b"
+name = "e6b-flight-computer"
 version = "0.1.0"
 description = "E6B flight computer in Python: wind triangle, crosswind, time-speed-distance, fuel, unit conversions, and navlogs"
 readme = "README.md"
