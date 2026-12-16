@@ -1,4 +1,5 @@
 # e6b
+> Try it in your browser: [sajidkabir.com/e6b](https://sajidkabir.com/e6b) · Install: `pip install e6b-flight-computer`
 
 [![CI](https://github.com/sajidkabir/e6b/actions/workflows/ci.yml/badge.svg)](https://github.com/sajidkabir/e6b/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
